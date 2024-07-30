@@ -17,3 +17,5 @@ The dashboard enabled quick, data-informed decisions, effectively displaying sal
 [linkedin](https://www.linkedin.com/posts/nandhini-srinivasan9_dataanalytics-powerbi-datavisualization-activity-7224054396291014657-a_YM?utm_source=share&utm_medium=member_desktop)
 
 
+
+![Screenshot 2024-07-29 180529](https://github.com/user-attachments/assets/fff9df2f-a471-4683-8544-e0130620d67a)
